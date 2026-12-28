@@ -1,0 +1,10 @@
+node_modules/
+.vercel/
+.tanstack/
+dist/
+screenshots/
+.node_modules.lock
+.env
+.env.*
+!.env.example
+*.log
