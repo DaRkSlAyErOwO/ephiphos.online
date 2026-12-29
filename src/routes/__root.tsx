@@ -14,9 +14,9 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Ephiphos. A Christmas Eve tree in the snow: ten ornaments, five garlands, five gifts, and a star.",
+          "Ephiphos is a map-first travel guide. Walk the world from Earth down to real places, then plan a car or motorbike trip with live weather, route, fuel, and food.",
       },
-      { name: "theme-color", content: "#10161c" },
+      { name: "theme-color", content: "#050506" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
